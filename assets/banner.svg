@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Nathan Hoche — AI Software Engineer</title>
+  <desc id="desc">Night sky portfolio banner with Nathan Hoche, AI Software Engineer at Körber Pharma, based in Cologne, Germany.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06080d"/>
+      <stop offset="1" stop-color="#0c121c"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="86%" cy="8%" r="60%">
+      <stop offset="0" stop-color="#4f7dff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#4f7dff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="8%" cy="96%" r="58%">
+      <stop offset="0" stop-color="#58e6c0" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#58e6c0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="55%" cy="120%" r="52%">
+      <stop offset="0" stop-color="#8f7dff" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#8f7dff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#d9ff92" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#d9ff92" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7f56a" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#8cc8ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#c7f56a" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="28" fill="url(#glowA)"/>
+  <rect width="1280" height="320" rx="28" fill="url(#glowB)"/>
+  <rect width="1280" height="320" rx="28" fill="url(#glowC)"/>
+
+  <g fill="#f4f1e8">
+    <circle cx="88" cy="36" r="1.2" opacity="0.45"/>
+    <circle cx="228" cy="72" r="1" opacity="0.28"/>
+    <circle cx="365" cy="28" r="1.5" opacity="0.5"/>
+    <circle cx="502" cy="94" r="1" opacity="0.32"/>
+    <circle cx="618" cy="42" r="1.3" opacity="0.46"/>
+    <circle cx="754" cy="76" r="1" opacity="0.26"/>
+    <circle cx="836" cy="34" r="1.3" opacity="0.4"/>
+    <circle cx="982" cy="54" r="1" opacity="0.35"/>
+    <circle cx="1188" cy="38" r="1.4" opacity="0.42"/>
+    <circle cx="1228" cy="118" r="1" opacity="0.3"/>
+    <circle cx="1032" cy="276" r="1.2" opacity="0.28"/>
+    <circle cx="1182" cy="286" r="1.5" opacity="0.42"/>
+    <circle cx="814" cy="260" r="1" opacity="0.26"/>
+    <circle cx="642" cy="244" r="1.2" opacity="0.3"/>
+    <circle cx="462" cy="272" r="1" opacity="0.24"/>
+    <circle cx="306" cy="252" r="1.3" opacity="0.26"/>
+    <circle cx="154" cy="284" r="1" opacity="0.22"/>
+  </g>
+
+  <g transform="translate(1074 158)">
+    <circle r="124" fill="url(#starGlow)"/>
+    <circle r="102" fill="none" stroke="url(#ring)" stroke-width="1.2" opacity="0.7"/>
+    <circle r="76" fill="none" stroke="#c7f56a" stroke-width="1" stroke-dasharray="3 9" opacity="0.26"/>
+    <circle r="118" fill="none" stroke="#dfecff" stroke-width="1" opacity="0.1"/>
+    <circle cx="-78" cy="-64" r="4" fill="#c7f56a" opacity="0.9"/>
+    <circle cx="86" cy="66" r="3" fill="#8cc8ff" opacity="0.75"/>
+    <g fill="#c7f56a" transform="rotate(8)">
+      <path d="M0-56C2.6-25.8 22.2-6.2 52 0 22.2 6.2 2.6 25.8 0 56-2.6 25.8-22.2 6.2-52 0-22.2-6.2-2.6-25.8 0-56Z" opacity="0.18" transform="translate(6 6)"/>
+      <path d="M0-56C2.6-25.8 22.2-6.2 52 0 22.2 6.2 2.6 25.8 0 56-2.6 25.8-22.2 6.2-52 0-22.2-6.2-2.6-25.8 0-56Z"/>
+    </g>
+  </g>
+
+  <g font-family="Manrope, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="66" y="52" width="404" height="32" rx="16" fill="#c7f56a" fill-opacity="0.08" stroke="#c7f56a" stroke-opacity="0.32"/>
+    <circle cx="84" cy="68" r="4" fill="#c7f56a"/>
+    <text x="98" y="72" fill="#c7f56a" font-size="11.5" font-weight="700" letter-spacing="1.8">AI SOFTWARE ENGINEER · KÖRBER PHARMA</text>
+
+    <text x="64" y="170" font-size="80" font-weight="800" letter-spacing="-3.5" fill="#f4f1e8">Nathan</text>
+    <text x="356" y="170" font-size="88" font-weight="500" font-style="italic" font-family="Georgia, Times New Roman, serif" letter-spacing="-2" fill="#f4f1e8">Hoche</text>
+    <circle cx="670" cy="160" r="7" fill="#c7f56a"/>
+
+    <text x="68" y="220" font-size="22" font-weight="500" fill="#c6cedb">I take LLMs from prototype to <tspan fill="#c7f56a" font-style="italic" font-family="Georgia, Times New Roman, serif" font-size="25">production.</tspan></text>
+
+    <g font-size="13.5" font-weight="600" fill="#8c99ad">
+      <text x="68" y="273">Cologne, Germany</text>
+      <text x="242" y="273" fill="#4b5568">·</text>
+      <text x="262" y="273">FR / EN</text>
+      <text x="356" y="273" fill="#4b5568">·</text>
+      <text x="376" y="273" fill="#c6cedb">nathan-hoche.github.io</text>
+    </g>
+  </g>
+</svg>

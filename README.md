@@ -1,71 +1,135 @@
-# Hi there 👋
+<div align="center">
+  <img src="assets/banner.svg" alt="Nathan Hoche — AI Software Engineer" width="100%" />
+</div>
 
-This is my Github profile, you can find here a part of my personnal projects and a list of my workshop for Epitech Toulouse! :wink:
+<h3 align="center">AI software engineer building reliable LLM systems.</h3>
 
-I am in love with Artificial Intelligence for more than 8 years now! During those years, I done a lot of projects, some of my projects are on Github, but not all of them. :sweat_smile: But I listed the most interestings ones here! :smile:
+<p align="center">
+  <a href="https://nathan-hoche.github.io/"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/nathan-hoche/">LinkedIn</a> ·
+  <a href="mailto:hochenat@gmail.com">Email</a> ·
+  <a href="https://nathan-hoche.github.io/resume/nathan-hoche-resume-en.pdf">CV</a>
+</p>
 
-> If you want more information you can find my portfolio [here](https://nathan-hoche.github.io/)
+---
 
-# My Project List
+## Hi, I'm Nathan
 
-You can find here a list of my projects, with a description, a link to the repository, the status of the project, the language used and the technology used. :wink:
+I'm a French AI software engineer based in Cologne, Germany. At **Körber Pharma**, I work on the AI that helps pharmaceutical manufacturers manage and build **MBR (Master Batch Record)** files for **PAS-X MES** — LLM-agent pipelines that turn paper or PDF recipes into MBR files, a chat interface over MBR content, and full software interaction through AI agents.
 
-But, in order to underlight some of my projects, I will create a list of my favorite projects! :smile:
+I care about systems that are useful, observable and debuggable: grounded answers, clear architectures and demos that actually run.
 
-### My Favorite Projects
+- **Now:** AI Software Engineer at Körber Pharma
+- **Before:** Generative AI Engineer at Axis Communications
+- **Education:** MSc Computer Science (Epitech) · MSc Artificial Intelligence (University of Kent)
+- **Languages:** French · English
 
-Here is a list of my favorite projects! :smile:
+## Selected projects
 
-| Rank in my Heart | Name | Type | Repository |
-|:----------------:|:----:|:----:|:----------:|
-| 1 | MonaLisa | Artificial Intelligence | [Here](https://github.com/nathan-hoche/MonaLisa) |
-| 2 | Car Racing | Artificial Intelligence | [Here](https://github.com/nathan-hoche/CarRacing)
-| 3 | Brainy Simulation | Artificial Intelligence | [Here](https://github.com/nathan-hoche/BrainySimulation) |
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://nathan-hoche.github.io/en/projects/mozart-teacher/">
+    <img src="https://nathan-hoche.github.io/projects/mozart-teacher/cover.webp" alt="Mozart Teacher" width="100%" />
+  </a>
+  <h3>01 · Mozart Teacher</h3>
+  <p>A piano course PWA and offline Android app that listens to your real piano through microphone or MIDI.</p>
+  <p><code>TypeScript</code> <code>Next.js</code> <code>Web Audio</code> <code>Capacitor</code></p>
+  <p>
+    <a href="https://github.com/nathan-hoche/MozartTeacher">GitHub</a> ·
+    <a href="https://nathan-hoche.github.io/MozartTeacher/">Live demo</a> ·
+    <a href="https://nathan-hoche.github.io/en/projects/mozart-teacher/">Case study</a>
+  </p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://nathan-hoche.github.io/en/projects/streamstats/">
+    <img src="https://nathan-hoche.github.io/projects/streamstats/cover.webp" alt="StreamStats" width="100%" />
+  </a>
+  <h3>02 · StreamStats</h3>
+  <p>A private, static dashboard for exploring a Spotify streaming history — charts, rankings, habits and year in review.</p>
+  <p><code>TypeScript</code> <code>React</code> <code>Vite</code> <code>Recharts</code></p>
+  <p>
+    <a href="https://github.com/nathan-hoche/streamstats">GitHub</a> ·
+    <a href="https://nathan-hoche.github.io/streamstats/">Live demo</a> ·
+    <a href="https://nathan-hoche.github.io/en/projects/streamstats/">Case study</a>
+  </p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://nathan-hoche.github.io/en/projects/monalisa/">
+    <img src="https://nathan-hoche.github.io/projects/monalisa/cover.webp" alt="MonaLisa" width="100%" />
+  </a>
+  <h3>03 · MonaLisa</h3>
+  <p>Recreates an image with polygons, generation after generation, using a genetic algorithm.</p>
+  <p><code>Python</code> <code>Genetic algorithm</code> <code>PyPI</code></p>
+  <p>
+    <a href="https://github.com/nathan-hoche/MonaLisa">GitHub</a> ·
+    <a href="https://pypi.org/project/monailisa/">PyPI</a> ·
+    <a href="https://nathan-hoche.github.io/en/projects/monalisa/">Case study</a>
+  </p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://nathan-hoche.github.io/en/projects/carracing/">
+    <img src="https://nathan-hoche.github.io/projects/carracing/cover.webp" alt="CarRacing" width="100%" />
+  </a>
+  <h3>04 · CarRacing</h3>
+  <p>Reinforcement-learning algorithms and neural networks implemented from scratch to drive a car on a track.</p>
+  <p><code>Python</code> <code>DQN</code> <code>NEAT</code> <code>CNN</code></p>
+  <p>
+    <a href="https://github.com/nathan-hoche/CarRacing">GitHub</a> ·
+    <a href="https://nathan-hoche.github.io/en/projects/carracing/">Case study</a>
+  </p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://nathan-hoche.github.io/en/projects/reposniffer/">
+    <img src="https://nathan-hoche.github.io/projects/reposniffer/cover.webp" alt="RepoSniffer" width="100%" />
+  </a>
+  <h3>05 · RepoSniffer</h3>
+  <p>Semantic GitHub repository search for coding agents, exposed as a CLI and an MCP server.</p>
+  <p><code>Python</code> <code>MCP</code> <code>Embeddings</code> <code>GitHub API</code></p>
+  <p>
+    <a href="https://github.com/nathan-hoche/RepoSniffer">GitHub</a> ·
+    <a href="https://pypi.org/project/reposniffer/">PyPI</a> ·
+    <a href="https://nathan-hoche.github.io/en/projects/reposniffer/">Case study</a>
+  </p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://nathan-hoche.github.io/en/projects/gan-music/">
+    <img src="https://nathan-hoche.github.io/projects/gan/cover.webp" alt="GAN Music Generation" width="100%" />
+  </a>
+  <h3>06 · GAN Music Generation</h3>
+  <p>A GAN trained on piano rolls from the Maestro dataset to generate piano music, rendered back to MIDI and audio.</p>
+  <p><code>Python</code> <code>Keras</code> <code>GAN</code> <code>MIDI</code></p>
+  <p>
+    <a href="https://github.com/nathan-hoche/GAN-MusicGeneration">GitHub</a> ·
+    <a href="https://nathan-hoche.github.io/en/projects/gan-music/">Case study</a>
+  </p>
+</td>
+</tr>
+</table>
 
-> :warning: You can find a lot more information about those projects in their repository! :wink:
+## Toolbox
 
-#### Project Results
+`Python` · `TypeScript` · `LLM agents` · `MCP` · `RAG` · `Evaluation` · `Azure OpenAI` · `PyTorch` · `scikit-learn` · `React` · `Node.js` · `Docker` · `Kubernetes` · `Git / Linux`
 
-| #1 Monalisa | #2 Car Racing |
-|-------------|---------------|
-| <img src="https://github.com/nathan-hoche/MonaLisa/blob/main/gif/logo-60fps.gif" width="200"/>  | <img src="https://github.com/nathan-hoche/CarRacing/blob/main/img/gif/FullyConnected_Genetic.gif" width="200"/> 
+## Experience
 
-## Artificial Intelligence
+| Period | Role | Company | Location |
+| --- | --- | --- | --- |
+| 2026 — present | AI Software Engineer | **Körber Pharma** | Sankt Augustin, Germany |
+| 2025 — 2026 | Generative AI Engineer | **Axis Communications** | Lund, Sweden |
+| 2024 | AI Engineer — Internship | **Expleo** | Toulouse, France |
+| 2020 — 2022 | Data Science — Internship | **Paarly** | Toulouse, France |
 
-Here is a list of my project on Github about Artificial Intelligence. :robot:
+## Community
 
-| Number | Name | Description | Repository | Status | Language | Technology |
-|:------:|:----:|:-----------:|:----------:|:------:|:--------:|:----------:|
-| 1 | MonaLisa | Recreate an image using polygon and Genetic Algorithm | [Here](https://github.com/nathan-hoche/MonaLisa) | :white_check_mark: | Python | Genetic Algorithm |
-| 2 | Car Racing | Implementation of several Reinforcement Learning Algorithm combined with Neural network in a Car racing | [Here](https://github.com/nathan-hoche/CarRacing) | :white_check_mark: | Python | Genetic Algorithm, DQN, Neat, DDPG / CNN, Neural Network, Kmeans / numpy |
-| 3 | Brainy Simulation | Implementation of neural network (Perceptron + Deep Neural Network) from scratch | [Here](https://github.com/nathan-hoche/BrainySimulation) | :white_check_mark: | Python | numpy, matplotlib |
-| 4 | Algorithm | List of Algorithm with implementation from scratch in basic case | [Here](https://github.com/nathan-hoche/Algorithm) | :white_check_mark: | Python | ... |
+I organised AI, data-science and web-scraping talks and workshops at **Epitech Toulouse** — including NLP, deep learning, GANs, genetic algorithms and Python tooling.
 
-
-## Workshop
-
-Here is the list of workshop I organized for Epitech Toulouse. :school:
-
-<details>
-<summary>Click Here! :scroll:</summary>
-<!--All you need is a blank line-->
-
-| Number | Name | Description | Repository | Status | Language | Technology | Year of Organization |
-|:------:|:----:|:-----------:|:----------:|:------:|:--------:|:----------:|:--------------------:|
-| 1 | Workshop IA Pong | Create a Pong IA | [Here](https://github.com/nathan-hoche/Worshop_IA_Pong) | :white_check_mark: | Python | pygame | 2020 |
-| 2 | Workshop Pacman | Create Pacman's Ghost IA | [Here](https://github.com/nathan-hoche/WorkshopPacman) | :white_check_mark: | Python | pygame | 2020 |
-| 3 | Introduction to Python libraries for Data Science | Introduction to Numpy, Pandas and Matplotlib | [Here](https://github.com/nathan-hoche/Workshop-2024) | :white_check_mark: | Python | numpy, pandas, matplotlib, seaborn | 2024 |
-| 4 | Clustering Classification | Presentation of clustering classification techniques, as well as the use of data processing techniques | [Here](https://github.com/nathan-hoche/Workshop-2024) | :white_check_mark: | Python | numpy, pandas, matplotlib, seaborn, sklearn | 2024 |
-| 5 | Decision Tree | Implementation and use of decision trees through the Titanic problem | [Here](https://github.com/nathan-hoche/Workshop-2024) | :white_check_mark: | Python | numpy, pandas, matplotlib, seaborn, sklearn | 2024 |
-| 6 | Genetic Algorithm, an universal algorithm | Implementation of a genetic algorithm to find a solution to the travelsman problem | [Here](https://github.com/nathan-hoche/Workshop-2024) | :white_check_mark: | Python | / | 2024 |
-| 7 | Genetic Programming | Implementation of a genetic algorithm to solve complex problems via openai gym | [Here](https://github.com/nathan-hoche/Workshop-2024) | :white_check_mark: | Python | openAI gymnasium | 2024 |
-| 8 | Deep Learning for Image Processing | Discover big data management techniques using the MNIST and Cifar10 datasets  | [Here](https://github.com/nathan-hoche/Workshop-2024) | :white_check_mark: | Python | keras, pandas, matplotlib | 2024 |
-| 9 | Natural Language Processing | Discover the techniques involved in creating a chatbot | [Here](https://github.com/nathan-hoche/Workshop-2024) | :white_check_mark: | Python | nltk, keras | 2024 |
-| 10 | Generative Adversarial Network | Discovering GANs to use them for image generation | [Here](https://github.com/nathan-hoche/Workshop-2024) | :white_check_mark: | Python | keras | 2024 |
-| 11 | Create a bot discord in python | Create a bot discord in python | [Here](https://github.com/nathan-hoche/Workshop-Bot-Discord/blob/master/Workshop-bot-discord.md) | :white_check_mark: | Python | discord api | 2020 |
-| 12 | One week to create a blog | Create a blog in one week | [Here](https://github.com/nathan-hoche/One-Week-blog-creation) (In French) | :white_check_mark: | Python | HTML, CSS, JS |
-| 13 | Basic webscraping in python | Basic webscraping in python | [Here](https://github.com/nathan-hoche/Workshop_WebScraping_Python) | :white_check_mark: | Python | requests, beautifulsoup | 2020/2021/2023 |
-| 14 | Basic crawling in python | Basic crawling in python | [Here](https://github.com/nathan-hoche/Workshop_crawling) | :white_check_mark: | Python | requests, beautifulsoup | 2020/2021/2023 |
-| 15 | WebScraping using Selenium Python | WebScraping using Selenium Python | [Here](https://github.com/nathan-hoche/Workshop-WebScraping-Dynamic) | :white_check_mark: | Python | selenium | 2021/2021/2023 |
-</details>
-
+<p align="center">
+  <a href="https://nathan-hoche.github.io/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/nathan-hoche/">LinkedIn</a> ·
+  <a href="mailto:hochenat@gmail.com">hochenat@gmail.com</a>
+</p>

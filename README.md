@@ -2,10 +2,13 @@
   <img src="assets/banner.svg" alt="Nathan Hoche — AI Software Engineer" width="100%" />
 </div>
 
-<h3 align="center">AI software engineer building reliable LLM systems.</h3>
+<p align="center">
+  <a href="https://nathan-hoche.github.io/">
+    <img src="assets/portfolio-cta.svg" alt="Explore my full portfolio — nathan-hoche.github.io" width="560" />
+  </a>
+</p>
 
 <p align="center">
-  <a href="https://nathan-hoche.github.io/"><strong>Portfolio</strong></a> ·
   <a href="https://www.linkedin.com/in/nathan-hoche/">LinkedIn</a> ·
   <a href="mailto:hochenat@gmail.com">Email</a> ·
   <a href="https://nathan-hoche.github.io/resume/nathan-hoche-resume-en.pdf">CV</a>
@@ -13,16 +16,9 @@
 
 ---
 
-## Hi, I'm Nathan
+I build open-source tools and experiments around LLM agents, retrieval and machine learning. I'm currently an AI Software Engineer at **Körber Pharma**, working on AI for MBRs and PAS-X MES.
 
-I'm a French AI software engineer based in Cologne, Germany. At **Körber Pharma**, I work on the AI that helps pharmaceutical manufacturers manage and build **MBR (Master Batch Record)** files for **PAS-X MES** — LLM-agent pipelines that turn paper or PDF recipes into MBR files, a chat interface over MBR content, and full software interaction through AI agents.
-
-I care about systems that are useful, observable and debuggable: grounded answers, clear architectures and demos that actually run.
-
-- **Now:** AI Software Engineer at Körber Pharma
-- **Before:** Generative AI Engineer at Axis Communications
-- **Education:** MSc Computer Science (Epitech) · MSc Artificial Intelligence (University of Kent)
-- **Languages:** French · English
+`Python` · `TypeScript` · `LLM agents` · `MCP` · `RAG` · `Evaluation` · `PyTorch` · `React`
 
 ## Selected projects
 
@@ -111,25 +107,19 @@ I care about systems that are useful, observable and debuggable: grounded answer
 </tr>
 </table>
 
-## Toolbox
+## More on GitHub
 
-`Python` · `TypeScript` · `LLM agents` · `MCP` · `RAG` · `Evaluation` · `Azure OpenAI` · `PyTorch` · `scikit-learn` · `React` · `Node.js` · `Docker` · `Kubernetes` · `Git / Linux`
-
-## Experience
-
-| Period | Role | Company | Location |
-| --- | --- | --- | --- |
-| 2026 — present | AI Software Engineer | **Körber Pharma** | Sankt Augustin, Germany |
-| 2025 — 2026 | Generative AI Engineer | **Axis Communications** | Lund, Sweden |
-| 2024 | AI Engineer — Internship | **Expleo** | Toulouse, France |
-| 2020 — 2022 | Data Science — Internship | **Paarly** | Toulouse, France |
-
-## Community
-
-I organised AI, data-science and web-scraping talks and workshops at **Epitech Toulouse** — including NLP, deep learning, GANs, genetic algorithms and Python tooling.
+- [LLM Chess Player](https://github.com/nathan-hoche/LLM_Chess_Player) — play chess against a local LLM through an MCP server that validates the board and legal moves.
+- [MCP Chess](https://github.com/nathan-hoche/MCP_Chess) & [MCP Uno Card Game](https://github.com/nathan-hoche/MCP_UnoCardGame) — small MCP servers for tool-use experiments.
+- [Thinking Model for Data Exploration](https://github.com/nathan-hoche/Thinking_Model_For_Data_Exploration) — dataset exploration guided by a local reasoning model.
+- [MarIA](https://github.com/nathan-hoche/MarIA) — genetic algorithm that learns to solve platformer levels.
+- [Brainy Simulation](https://github.com/nathan-hoche/BrainySimulation) — perceptron and deep neural network implemented from scratch.
+- [Algorithm](https://github.com/nathan-hoche/Algorithm) — classic algorithms implemented from scratch with simple use cases.
 
 <p align="center">
-  <a href="https://nathan-hoche.github.io/">Portfolio</a> ·
+  <a href="https://nathan-hoche.github.io/"><strong>Portfolio</strong></a> ·
   <a href="https://www.linkedin.com/in/nathan-hoche/">LinkedIn</a> ·
-  <a href="mailto:hochenat@gmail.com">hochenat@gmail.com</a>
+  <a href="mailto:hochenat@gmail.com">Email</a>
 </p>
+
+<p align="center"><sub>Case studies, demos and CV at <a href="https://nathan-hoche.github.io/">nathan-hoche.github.io</a></sub></p>

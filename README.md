@@ -2,23 +2,30 @@
   <img src="assets/banner.svg" alt="Nathan Hoche — AI Software Engineer" width="100%" />
 </div>
 
-<p align="center">
-  <a href="https://nathan-hoche.github.io/">
-    <img src="assets/portfolio-cta.svg" alt="Explore my full portfolio — nathan-hoche.github.io" width="560" />
-  </a>
-</p>
-
-<p align="center">
+<h3 align="center">
+  <a href="https://nathan-hoche.github.io/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/nathan-hoche/">LinkedIn</a> ·
   <a href="mailto:hochenat@gmail.com">Email</a> ·
   <a href="https://nathan-hoche.github.io/resume/nathan-hoche-resume-en.pdf">CV</a>
-</p>
+</h3>
+
+<p align="center"><sub>Case studies, demos and full background at <a href="https://nathan-hoche.github.io/"><strong>nathan-hoche.github.io</strong></a></sub></p>
 
 ---
 
-I build open-source tools and experiments around LLM agents, retrieval and machine learning. I'm currently an AI Software Engineer at **Körber Pharma**, working on AI for MBRs and PAS-X MES.
+## Hi, I'm Nathan
 
-`Python` · `TypeScript` · `LLM agents` · `MCP` · `RAG` · `Evaluation` · `PyTorch` · `React`
+I'm a French AI software engineer based in Cologne, Germany. At **Körber Pharma**, I work on the AI that helps pharmaceutical manufacturers manage and build **MBR (Master Batch Record)** files for **PAS-X MES** — LLM-agent pipelines that turn paper or PDF recipes into MBR files, a chat interface over MBR content, full software interaction through AI agents, and UI/UX improvements and new features across the software.
+
+Previously, I worked as a Generative AI Engineer at **Axis Communications** on multi-agent frameworks, MCP tools, SQL agents and RAG pipelines. I hold an MSc in Computer Science from Epitech and an MSc in Artificial Intelligence from the University of Kent, and I organised AI, data-science and web-scraping talks and workshops at Epitech Toulouse.
+
+I care about systems that are useful, observable and debuggable: grounded answers, clear architectures and demos that actually run.
+
+- **Now:** AI Software Engineer at Körber Pharma
+- **Before:** Generative AI Engineer at Axis Communications
+- **Education:** MSc Computer Science (Epitech) · MSc Artificial Intelligence (University of Kent)
+- **Languages:** French · English
+- **Toolbox:** `Python` · `TypeScript` · `LLM agents` · `MCP` · `RAG` · `Evaluation` · `Azure OpenAI` · `PyTorch` · `scikit-learn` · `React` · `Docker` · `Git / Linux`
 
 ## Selected projects
 
